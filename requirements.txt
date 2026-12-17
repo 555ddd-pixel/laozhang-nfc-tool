@@ -1,0 +1,6 @@
+# 核心依赖
+pyserial>=3.5          # PN532 UART
+pyscard>=2.0.0         # ACR122U / 通用 PC/SC
+
+# 可选
+# pyusb>=1.2.1         # 部分 USB 读卡器
